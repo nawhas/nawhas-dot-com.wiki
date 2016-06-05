@@ -1,0 +1,1 @@
+For PHP, follow the [PSR-2 Coding Standard](http://www.php-fig.org/psr/psr-2/).
