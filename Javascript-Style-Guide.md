@@ -1,0 +1,1 @@
+For Javascript, follow the [Airbnb JS Code Style Guide](http://airbnb.io/javascript/)
