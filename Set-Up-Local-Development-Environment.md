@@ -3,7 +3,7 @@
 * [Composer](https://getcomposer.org/) (installed globally) - [Installation Guide](https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx)
 * [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 * [Vagrant](https://www.vagrantup.com/downloads.html)
-
+* [SSH Key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#platform-windows)
 ### Getting Started
 Clone the repository to a folder of your choice on your machine.
 
