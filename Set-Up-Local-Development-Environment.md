@@ -17,6 +17,8 @@ git clone https://github.com/nawhas/nawhas-dot-com.git
 cd nawhas-dot-com
 ```
 
+Copy the sample environment file `.env.sample` in the project root and save it as `.env`. No changes should be necessary right now.
+
 Install composer dependencies and prepare the development VM.
 ```
 composer install
@@ -34,6 +36,11 @@ Log into the newly created VM.
 ```
 vagrant ssh
 cd nawhas-dot-com
+```
+
+Generate an encryption key (in the VM)
+```
+php artisan key:generate
 ```
 
 Migrate Database Tables
