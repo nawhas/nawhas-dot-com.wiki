@@ -54,7 +54,7 @@ sudo nano /etc/hosts # you may be asked for your password.
 ```
 In this file, add the following line: 
 ```
-192.168.10.10  hourglass.app
+192.168.10.10  nawhas.app
 ```
 Close the file by pressing `Control + X` and enter `Y` to save the changes.
 
